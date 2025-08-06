@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Produk Kesehatan</title>
+</head>
+<body>
+    <h1>Daftar Produk</h1>
+    <ul>
+        {% for item in produk %}
+        <li>
+            <h3>{{ item[0] }}</h3>
+            <img src="{{ item[2] }}" width="200">
+            <p>Harga: Rp {{ "{:,}".format(item[1]) }}</p>
+        </li>
+        {% endfor %}
+    </ul>
+</body>
+</html>
